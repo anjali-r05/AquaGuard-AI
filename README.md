@@ -254,7 +254,7 @@ Add actual screenshots of your running application in the `screenshots/` folder.
 ![AquaGuard AI Dashboard](screenshots/dashboard.png)
 
 ### Correlation matrix
-![Correlation matrix](screenshots/Correlationmatrix.png)
+![Correlation matrix](screenshots/Correlation matrix.png)
 
 ### model-comparison
 ![model comparison](screenshots/model-comparison.png)
