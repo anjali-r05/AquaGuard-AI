@@ -260,7 +260,8 @@ Add actual screenshots of your running application in the `screenshots/` folder.
 ![model comparison](screenshots/model-comparison.png)
 
 ### Water Quality Assessment Report
-![PDF Report](screenshots/safetyandassessments.png)
+![PDF Report](screenshots/safetyandassessments.png)<img width="1920" height="1080" alt="Safety and Reports" src="https://github.com/user-attachments/assets/d0a11140-d154-4691-8889-ad310d3984a9" />
+
 
 ## 🔮 Future Scope
 
