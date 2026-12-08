@@ -257,7 +257,8 @@ Add actual screenshots of your running application in the `screenshots/` folder.
 ![Correlation matrix](screenshots/Correlation matrix.png)
 
 ### model-comparison
-![model comparison](screenshots/model-comparison.png)
+![model comparison](screenshots/model-comparison.png)<img width="1920" height="1080" alt="Correlation matrix" src="https://github.com/user-attachments/assets/885a9b0f-a0c9-4349-b84b-470f4d945d92" />
+
 
 ### Water Quality Assessment Report
 ![PDF Report](screenshots/safetyandassessments.png)<img width="1920" height="1080" alt="Safety and Reports" src="https://github.com/user-attachments/assets/d0a11140-d154-4691-8889-ad310d3984a9" />
