@@ -253,20 +253,14 @@ Add actual screenshots of your running application in the `screenshots/` folder.
 ### Main Dashboard
 ![AquaGuard AI Dashboard](screenshots/dashboard.png)
 
-### Water Potability Prediction
-![Prediction Module](screenshots/prediction.png)
+### Correlation matrix
+![Correlation matrix](screenshots/Correlationmatrix.png)
 
-### Explainable AI
-![Explainable AI Module](screenshots/explainable-ai.png)
-
-### Water Quality Analytics
-![Analytics Dashboard](screenshots/analytics.png)
+### model-comparison
+![model comparison](screenshots/model-comparison.png)
 
 ### Water Quality Assessment Report
-![PDF Report](screenshots/report.png)
-
-### Sample History
-![Prediction History](screenshots/history.png)
+![PDF Report](screenshots/safetyandassessments.png)
 
 ## 🔮 Future Scope
 
